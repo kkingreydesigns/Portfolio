@@ -1,3 +1,9 @@
+/* Site green (matches the Back to Projects button) */
+:root {
+  --site-green: #708238;
+  --site-green-dark: #5a6a2d;
+}
+
 /* Full-page background */
 body {
   margin: 0;
@@ -26,11 +32,22 @@ body {
 }
 
 .btn-primary {
-  background-color: #708238 !important;
-  border-color: #708238 !important;
-  padding-left: 50px;
-  padding-right: 50px;
+  background-color: var(--site-green) !important;
+  border-color: var(--site-green) !important;
+  border-radius: 999px;
+  padding: 0.7rem 1.8rem;
   margin-top: 20px;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: var(--site-green-dark) !important;
+  border-color: var(--site-green-dark) !important;
+  color: #fff;
 }
 
 .main-header {
@@ -93,6 +110,11 @@ body {
 .project-page {
   padding-top: 150px;
   padding-bottom: 3rem;
+}
+
+/* Case-study pages with a long header use less space above the title */
+.project-page-compact {
+  padding-top: 60px;
 }
 
 /* Mobile: let pages grow with their content and keep spacing tight */
@@ -173,15 +195,16 @@ body {
 }
 
 .btn-pill-filled {
-  background: #7baf78;
-  border-color: #7baf78;
+  background: var(--site-green);
+  border-color: var(--site-green);
+  color: #fff;
 }
 
 .btn-pill-filled:hover,
 .btn-pill-filled:focus-visible {
-  background: #68a065;
-  border-color: #68a065;
-  color: #000;
+  background: var(--site-green-dark);
+  border-color: var(--site-green-dark);
+  color: #fff;
 }
 
 .btn-pill-outline {
@@ -350,7 +373,7 @@ body {
 .project-link {
   display: inline-block;
   margin-top: 0.9rem;
-  color: #3f7a3c;
+  color: var(--site-green);
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
@@ -363,10 +386,59 @@ body {
 
 .project-link:hover,
 .project-link:focus-visible {
-  color: #2f5f2d;
+  color: var(--site-green-dark);
 }
 
 .project-link:hover .project-link-arrow,
 .project-link:focus-visible .project-link-arrow {
   transform: translateX(4px);
+}
+
+/* Case study pages */
+.case-subtitle {
+  margin: 0.25rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+.case-section p,
+.case-list {
+  font-weight: 300;
+}
+
+.case-list {
+  padding-left: 1.2rem;
+}
+
+.case-list li {
+  margin-bottom: 0.25rem;
+}
+
+.iteration-title {
+  margin: 0 0 0.9rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.case-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.case-title-row h1 {
+  margin: 0;
+}
+
+.case-label {
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
