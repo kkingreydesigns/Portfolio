@@ -291,3 +291,19 @@ body {
     max-height: 420px;
   }
 }
+
+/* Project titles shown under each card */
+.project-caption {
+  display: block;
+  margin-top: 0.75rem;
+  color: inherit;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.project-caption:hover,
+.project-caption:focus-visible {
+  text-decoration: underline;
+}
