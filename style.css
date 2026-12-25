@@ -124,3 +124,94 @@ body {
     min-height: 100vh;
   }
 }
+
+/* Homepage hero */
+.home-subtitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin: 1.5rem 0 1.25rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.home-subtitle-rule {
+  width: 40px;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.home-intro {
+  max-width: 34rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 3rem;
+}
+
+.btn-pill {
+  display: inline-block;
+  padding: 0.7rem 1.8rem;
+  border: 2px solid #000;
+  border-radius: 999px;
+  color: #000;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-pill-filled {
+  background: #7baf78;
+  border-color: #7baf78;
+}
+
+.btn-pill-filled:hover,
+.btn-pill-filled:focus-visible {
+  background: #68a065;
+  border-color: #68a065;
+  color: #000;
+}
+
+.btn-pill-outline {
+  background: transparent;
+}
+
+.btn-pill-outline:hover,
+.btn-pill-outline:focus-visible {
+  background: #000;
+  color: #fff;
+}
+
+@media (max-width: 767.98px) {
+  .home-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .home-intro {
+    font-size: 1.1rem;
+  }
+
+  .btn-pill {
+    padding: 0.6rem 1.3rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Nudge the homepage content above the vertical center */
+@media (min-width: 768px) {
+  .hero-home {
+    padding-bottom: 6rem;
+  }
+}
