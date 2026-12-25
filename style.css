@@ -442,3 +442,14 @@ body {
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+
+/* Contact page heading: half the size of the homepage heading */
+.contact-heading {
+  font-size: 5rem;
+}
+
+@media (max-width: 767.98px) {
+  .contact-heading {
+    font-size: 7vw;
+  }
+}
